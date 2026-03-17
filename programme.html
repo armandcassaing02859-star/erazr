@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Climber</title>
+    <style>
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(#764ba2 100%);
+            min-height: 100vh;
+            display: flex; 
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 60px 80px;
+            border-radius: 20px;
+        }
+
+        h1 {
+            font-size: 48px;
+            color: #333;
+            }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+        }
+
+        button {
+            padding: 15px 40px;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+        }
+
+        .btn-connecter {
+            background-color: #667eea;
+            color: white;
+        }
+
+        .btn-connecter:hover {
+            background-color: ;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px(102, 126, 234, 0.4);
+        }
+
+        .btn-inscrire {
+            background-color: #764ba2;
+            color: white;
+        }
+
+        .btn-inscrire:hover {
+            background-color: ;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px (118, 75, 162, 0.4);
+        }
+
+        button:active {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Climber</h1>
+        <div class="buttons">
+            <button class="btn-inscrire" onclick="window.location.href='inscription.html'">S'inscrire</button>
+        </div>
+        <br>
+        <div class="buttons">
+             <button class="btn-connecter" onclick="window.location.href='conexion.html'">Connecter</button>
+        </div>
+         
+    </div>
+</body>
+</html>
